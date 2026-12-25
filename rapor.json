@@ -1,0 +1,29 @@
+{
+    "ogrenci_no": "250401048",
+    "esik": 5,
+    "genel_durum": {
+        "severity": "Medium",
+        "öneri": "Bulguları tek tek inceleyin."
+    },
+    "toplam_bulgu": 3,
+    "bulgular": [
+        {
+            "dosya": "yeni_48.txt",
+            "durum": "Eklendi",
+            "severity": "Low",
+            "öneri": "Dosyanın kaynağını kontrol edin."
+        },
+        {
+            "dosya": "dosya_48_01.txt",
+            "durum": "Değiştirildi",
+            "severity": "Medium",
+            "öneri": "İçerik değişikliğinin onaylı olduğunu doğrulayın."
+        },
+        {
+            "dosya": "dosya_48_02.txt",
+            "durum": "Silindi",
+            "severity": "High",
+            "öneri": "Silme işlemini araştırın ve yedekleri kontrol edin."
+        }
+    ]
+}
